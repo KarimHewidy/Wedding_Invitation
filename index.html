@@ -272,11 +272,14 @@
 
     .env-names {
       font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 21px;
+      font-size: clamp(16px, 4.6vw, 19px);
       font-weight: 600;
       line-height: 1.15;
       color: var(--crimson);
-      letter-spacing: 0.03em;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      width: max-content;
+      max-width: none;
     }
 
     body.is-envelope-open #opening .env-flap {
@@ -678,7 +681,7 @@
       .envelope-wrap { position: absolute; left: 50%; bottom: max(28px, calc(env(safe-area-inset-bottom) + 18px)); transform: translateX(-50%); width: min(250px, 82vw); padding: 0; z-index: 5; }
       .envelope { width: min(166px, 48vw); height: min(120px, 35vw); margin-bottom: 12px; }
       .env-lettering { top: 55%; bottom: 8px; left: 10px; right: 10px; }
-      .env-names { font-size: clamp(18px, 5.8vw, 21px); }
+      .env-names { font-size: clamp(15px, 4.6vw, 17px); }
       .env-seal { width: 36px; height: 36px; }
       .hint { font-size: 11px; letter-spacing: .16em; padding: 8px 16px; }
       .hero::before { inset: 10px; border-radius: 13px; }
